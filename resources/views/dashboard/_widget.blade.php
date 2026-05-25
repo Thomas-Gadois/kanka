@@ -27,7 +27,7 @@ use App\Enums\Widget;
                     @endif
                 </div>
                 <div class="hidden md:block flex-none handle cursor-move text-neutral-content" data-toggle="tooltip" data-title="{{ __('dashboard.setup.reorder.helper') }}">
-                    <x-icon class="fa-regular fa-arrows" />
+                    <x-icon class="fa-solid fa-arrows" />
                 </div>
             </div>
 
@@ -43,7 +43,7 @@ use App\Enums\Widget;
             @endif
             @if (in_array($widget->widget, [Widget::Recent, Widget::Random]))
                 <p class="text-neutral-content text-sm">
-                    <x-icon class="fa-regular fa-search" />
+                    <x-icon class="fa-solid fa-search" />
                 @if ($widget->entityType)
                     {!! $widget->entityType->plural() !!}
                 @elseif (!empty($widget->conf('singular')))
@@ -52,7 +52,7 @@ use App\Enums\Widget;
                     {{ __('dashboard.widgets.recent.all-entities') }}
                 @endif
                     @if (!empty($widget->conf('filters')))
-                        <x-icon class="fa-regular fa-filter" tooltip title="{{ $widget->conf('filters') }}" />
+                        <x-icon class="fa-solid fa-filter" tooltip title="{{ $widget->conf('filters') }}" />
                     @endif
                 </p>
             @endif
@@ -60,7 +60,7 @@ use App\Enums\Widget;
                 @php $galleryFolder = \App\Models\Image::find($widget->conf('folder_id')); @endphp
                 @if ($galleryFolder)
                     <p class="text-neutral-content text-sm">
-                        <x-icon class="fa-regular fa-folder" />
+                        <x-icon class="fa-solid fa-folder" />
                         {{ $galleryFolder->name }}
                     </p>
                 @endif
