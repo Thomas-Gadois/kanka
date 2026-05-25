@@ -51,7 +51,7 @@ class SubscriptionDeletedEmailJob implements ShouldQueue
 
         $user->notify(new Header(
             'subscriptions.deleted',
-            'far fa-credit-card',
+            'fa-solid fa-credit-card',
             'red'
         ));
 

@@ -48,7 +48,7 @@ class SubscriptionFailedEmailJob implements ShouldQueue
 
         $user->notify(new Header(
             'subscriptions.failed',
-            'far fa-credit-card',
+            'fa-solid fa-credit-card',
             'red'
         ));
 

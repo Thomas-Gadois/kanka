@@ -61,7 +61,7 @@ class MoonService
     protected function addPhases(float $start, array $moon): void
     {
         // Full & New Moon
-        $this->addPhase($start, $moon, 'full', 'far fa-circle');
+        $this->addPhase($start, $moon, 'full', 'fa-solid fa-circle');
         $newMoon = $start + ($moon['fullmoon'] / 2);
         $this->addPhase($newMoon, $moon, 'new', 'fa-solid fa-circle');
 
