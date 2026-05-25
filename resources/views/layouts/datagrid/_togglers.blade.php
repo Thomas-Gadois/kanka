@@ -37,7 +37,7 @@
         </a>
     @else
         <a class="btn2" href="{{ route($route, [$campaign, 'm' => 'grid', 'bookmark' => $bookmark ?? null]) }}" data-toggle="tooltip" data-title="{{ __('datagrids.modes.grid') }}">
-            <x-icon class="fa-solid fa-grid-2" />
+            <x-icon class="fa-solid fa-table-cells" />
             <span class="sr-only">{{ __('datagrids.modes.grid') }}</span>
         </a>
     @endif
@@ -46,7 +46,7 @@
 @if ((isset($nestable) && empty($forceMode)) || (isset($entityType) && $entityType->isCustom()))
     @if ($nestable)
         <a class="btn2" href="{{ route($route, array_merge([$campaign, 'n' => false, 'bookmark' => $bookmark ?? null], [isset($entityType) && $entityType->isCustom() ? $entityType : null])) }}" data-toggle="tooltip" data-title="{{ __('datagrids.modes.flatten') }}">
-            <x-icon class="fa-solid fa-boxes-stacked" />
+            <x-icon class="fa-solid fa-cubes" />
             <span class="sr-only">{{ __('datagrids.modes.flatten') }}</span>
         </a>
     @else

@@ -56,5 +56,12 @@ RUN mv /var/www/html/public /var/www/html/public_baked \
 COPY deploy/entrypoint.sh /usr/local/bin/entrypoint.sh
 RUN chmod +x /usr/local/bin/entrypoint.sh
 
+# Rename public so the shared volume can be mounted at /public
+RUN mv /var/www/html/public /var/www/html/public_baked \
+    && mkdir /var/www/html/public \
+    && date +%s > /var/www/html/public_baked/.image_hash
+
+COPY deploy/entrypoint.sh /usr/local/bin/entrypoint.sh
+RUN chmod +x /usr/local/bin/entrypoint.sh
+
 ENTRYPOINT ["/usr/local/bin/entrypoint.sh"]
-CMD ["php-fpm"]
