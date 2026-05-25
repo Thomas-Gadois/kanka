@@ -158,9 +158,9 @@ class EntityAsset extends Model
 
         return match ($this->image->ext) {
             'pdf' => 'fa-solid fa-file-pdf',
-            'json' => 'fa-solid fa-brackets-curly',
-            'mp3', 'mp4', 'ogg' => 'fa-solid fa-file-music',
-            'xls', 'xlsx' => 'fa-solid fa-file-xls',
+            'json' => 'fa-solid fa-code',
+            'mp3', 'mp4', 'ogg' => 'fa-solid fa-file-audio',
+            'xls', 'xlsx' => 'fa-solid fa-file',
             'csv' => 'fa-solid fa-file-csv',
             default => 'fa-solid fa-file',
         };

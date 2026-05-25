@@ -77,7 +77,7 @@ class Webhook extends Layout
             ],
             'test' => [
                 'label' => 'campaigns/webhooks.actions.test',
-                'icon' => 'fa-solid fa-webhook',
+                'icon' => 'fa-solid fa-share-nodes',
                 'route' => 'webhooks.test',
             ],
             'disable' => [

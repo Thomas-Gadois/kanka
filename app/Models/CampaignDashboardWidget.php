@@ -453,7 +453,7 @@ class CampaignDashboardWidget extends Model
         } elseif ($this->widget === Widget::Campaign) {
             return 'fa-solid fa-th-list';
         } elseif ($this->widget === Widget::Welcome) {
-            return 'fa-solid fa-party-horn';
+            return 'fa-solid fa-gift';
         } elseif ($this->widget === Widget::Onboarding) {
             return 'fa-solid fa-calendar-check';
         } elseif ($this->widget === Widget::Gallery) {

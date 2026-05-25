@@ -104,7 +104,7 @@ class Organisation extends Layout
                             __('entities.character') .
                             '"></i>';
                     } elseif ($model->pinnedToOrganisation()) {
-                        return '<i class="fa-solid fa-screen-users" data-toggle="tooltip" data-title="' .
+                        return '<i class="fa-solid fa-user-group" data-toggle="tooltip" data-title="' .
                             __('entities.organisation') .
                             '"></i>';
                     }

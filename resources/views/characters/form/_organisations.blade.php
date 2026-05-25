@@ -58,7 +58,7 @@ $statuses = [
                         <i
                             class="cursor-pointer hover:text-accent"
                             @click="isPrivate = !isPrivate"
-                            :class="isPrivate ? 'fa-solid fa-lock-keyhole' : 'fa-solid fa-unlock-keyhole'"
+                            :class="isPrivate ? 'fa-solid fa-lock' : 'fa-solid fa-unlock-keyhole'"
                             :title="isPrivate ? '{{ __('entities/attributes.visibility.private') }}' : '{{ __('entities/attributes.visibility.public') }}'"></i>
                     </div>
                 @endif

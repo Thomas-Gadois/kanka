@@ -138,7 +138,7 @@
                         v-tippy="i18n.flatten"
                     >
                         <i
-                            class="fa-solid fa-boxes-stacked"
+                            class="fa-solid fa-cubes"
                             aria-hidden="true"
                         ></i>
                     </button>
@@ -165,7 +165,7 @@
                         "
                         v-tippy="i18n.layout_grid"
                     >
-                        <i class="fa-solid fa-grid-2" aria-hidden="true"></i>
+                        <i class="fa-solid fa-table-cells" aria-hidden="true"></i>
                     </button>
                     <button
                         @click="
@@ -410,7 +410,7 @@
                     :href="emptyState.publicUrl"
                     class="text-link flex gap-1 items-center"
                 >
-                    <i class="fa-solid fa-sparkles" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
                     <span v-html="emptyState.public"></span>
                 </a>
                 <a

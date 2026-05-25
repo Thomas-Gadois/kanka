@@ -18,7 +18,7 @@
     <div class="toolbar fixed w-full bg-base-100 p-2 flex items-center justify-between gap-2 z-50" v-if="!loading && !error">
         <div class="flex gap-1 items-center">
             <a :href="urls.overview" :title="trans('back')" class="flex items-center gap-1">
-                <i class="fa-solid fa-left-to-bracket" aria-hidden="true"></i>
+                <i class="fa-solid fa-right-to-bracket" aria-hidden="true"></i>
                 <span v-html="name"></span>
             </a>
 
@@ -285,7 +285,7 @@
                     :class="{ 'btn-disabled': strokeSize === 1 }"
                     @click.stop="strokeSize = 1"
                 >
-                    <i class="fa-solid fa-paintbrush-fine" aria-hidden="true"></i>
+                    <i class="fa-solid fa-paintbrush" aria-hidden="true"></i>
                     <span class="sr-only" v-html="trans('thin-stroke')"></span>
                 </button>
                 <button
@@ -363,7 +363,7 @@
                     :title="trans('auto-font')"
                     @click.stop="autoFont()"
                 >
-                    <i class="fa-solid fa-text-size" aria-hidden="true"></i>
+                    <i class="fa-solid fa-font" aria-hidden="true"></i>
                     <span class="sr-only">{{ trans('auto-font') }}</span>
                 </button>
 
@@ -454,7 +454,7 @@
                     @click="toggleDrawing"
                     :title="trans('start-drawing')"
                     class="btn2 btn-sm join-item">
-                    <i class="fa-solid fa-scribble" aria-hidden="true" />
+                    <i class="fa-solid fa-pencil" aria-hidden="true" />
                     <span class="sr-only" v-html="trans('start-drawing')"></span>
                 </button>
             </div>

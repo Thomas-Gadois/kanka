@@ -30,7 +30,7 @@
             </x-dropdowns.item>
 
             <x-dropdowns.item :link="route('entities.entity_abilities.reorder', [$campaign, $entity])"
-                              icon="fa-solid fa-arrow-up-arrow-down">
+                              icon="fa-solid fa-sort">
                 <span class="grow">{{ __('entities/abilities.show.reorder') }}</span>
             </x-dropdowns.item>
 

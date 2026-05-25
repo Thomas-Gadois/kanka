@@ -12,7 +12,7 @@
         @else
             <li class="flex items-center">
                 <a href="{{ route('home') }}" class="text-base-content">
-                    <x-icon class="fa-solid fa-dashboard" />
+                    <x-icon class="fa-solid fa-gauge" />
                     <span class="hidden md:inline">
                         {{ __('dashboard.title') }}
                     </span>

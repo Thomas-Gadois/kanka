@@ -61,7 +61,7 @@ class AdminPageService
             ],
             [
                 'name' => __('campaigns.show.tabs.webhooks'),
-                'icon' => 'fa-solid fa-webhook',
+                'icon' => 'fa-solid fa-share-nodes',
                 'url' => route('webhooks.index', $campaign),
                 'group' => 'admin',
             ],
@@ -73,7 +73,7 @@ class AdminPageService
             ],
             [
                 'name' => __('campaigns/categories.tab'),
-                'icon' => 'fa-solid fa-floppy-disks',
+                'icon' => 'fa-solid fa-floppy-disk',
                 'url' => route('campaign.modules', $campaign),
                 'group' => 'admin',
             ],
